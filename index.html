@@ -3,18 +3,22 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'" />
+  <meta name="referrer" content="no-referrer" />
   <title>Vanesa Hercules</title>
-  <meta name="description" content="Vanesa Hercules — privacy technologist bridging privacy and engineering across web, data & AI." />
+  <meta name="description" content="Vanesa Hercules — privacy engineer for data analytics, adtech and AI: testing tracking and consent in practice, and building privacy into data pipelines and AI systems." />
   <meta property="og:title" content="Vanesa Hercules" />
-  <meta property="og:description" content="Bridging privacy and engineering across web, data & AI." />
+  <meta property="og:description" content="Privacy engineering for data analytics, adtech and AI." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://vnhercules.github.io/" />
-  <meta name="theme-color" content="#F4F2EE" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#15181C" media="(prefers-color-scheme: dark)" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231F2328'/%3E%3Ctext x='4' y='22' font-family='monospace' font-size='15' font-weight='700' fill='%23F4F2EE'%3Evh%3C/text%3E%3Crect x='23' y='11' width='4' height='12' fill='%2398B4C2'/%3E%3C/svg%3E" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <meta property="og:image" content="https://vnhercules.github.io/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Vanesa Hercules — Privacy engineer for data analytics, adtech and AI." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#FFFFFF" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232B2A33'/%3E%3Ctext x='5' y='21' font-family='system-ui,sans-serif' font-size='14' font-weight='700' fill='%23FFFFFF'%3Evh%3C/text%3E%3Ccircle cx='25' cy='20' r='2.2' fill='%23A79BEA'/%3E%3C/svg%3E" />
+  <link rel="preload" href="fonts/AtkinsonHyperlegible-Regular.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="style/style.css" />
 </head>
 <body id="top">
@@ -22,7 +26,7 @@
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header container">
-    <a href="#top" class="logo" aria-label="Home">vh<span class="cursor" aria-hidden="true">_</span></a>
+    <a href="#top" class="logo" aria-label="Home">Vanesa Hercules</a>
     <nav aria-label="Sections">
       <a href="#about">about</a>
       <a href="#writing">writing</a>
@@ -35,84 +39,61 @@
 
     <!-- HERO -->
     <section class="hero">
-      <p class="prompt"><span class="prompt-sign">$</span> whoami</p>
-      <p class="greeting">Hi, I'm Vanesa<span class="block-cursor" aria-hidden="true"></span></p>
-      <h1>Bridging privacy and engineering across web, data &amp;&nbsp;AI.</h1>
+      <h1>Privacy engineer for data analytics, adtech and AI.</h1>
     </section>
 
     <!-- ABOUT -->
     <section id="about" class="section about">
-      <h2><span class="path">~/</span>about</h2>
-      <div class="about-grid">
-        <div class="about-text">
-          <p>I'm a privacy technologist with a background in computer science who believes that good data practices and great products aren't at odds.</p>
-          <p class="emphasis">I enjoy digging into the messy, practical side of making privacy actually work in real-world systems.</p>
-          <p>My work spans the full data lifecycle:</p>
-          <ul class="dash-list">
-            <li>Analyze how data is collected — investigate cookie behavior, consent signal propagation, and network traffic flows between browsers, SDKs and third-party systems.</li>
-            <li>Help engineering and product teams embed privacy directly into data pipelines and infrastructure.</li>
-            <li>Advise on how organizations can build AI and data products that are powerful and trustworthy.</li>
-          </ul>
-          <p>When I step away from the screen, you'll find me tackling a DIY project of questionable ambition, riding my bike through city trails, and fueling both with local coffee and pastries.</p>
-        </div>
-        <figure class="doodle" aria-hidden="true">
-          <pre>
-      ( (
-       ) )
-    ........
-    |      |]
-    \      /
-     `----'</pre>
-          <figcaption>// fuel.status = "ok"</figcaption>
-        </figure>
+      <h2>about</h2>
+      <div class="about-text">
+        <p>I make privacy work where data actually moves: browsers, pipelines and models. My job is to find where data really goes, then help teams build systems that handle it the right way from the start.</p>
+        <ul class="dash-list">
+          <li><strong>Adtech</strong> — audit cookies, pixels and SDKs; trace consent and opt-out signals through browsers, tag managers, RTB,  third-party vendors and downstream data management platforms.</li>
+          <li><strong>Data analytics</strong> — build privacy into pipelines and infrastructure with engineering and product teams: data mapping, aggregation, anonymization, minimization, retention, and controls that hold up as the data scales.</li>
+          <li><strong>AI &amp; ML</strong> — advise on AI and ML products that are both powerful and trustworthy: where training and inference data comes from, how it flows, where the privacy risks are and how to mitigate them.</li>
+        </ul>
       </div>
     </section>
 
     <!-- WRITING -->
-    <section id="writing" class="section">
-      <h2><span class="path">~/</span>writing</h2>
+    <section id="writing" class="section writing">
+      <h2>writing</h2>
       <a class="card"
          href="https://iapp.org/news/a/gaps-in-website-opt-out-functionality-under-the-microscope-in-privacy-enforcement"
          target="_blank" rel="noopener noreferrer">
-        <span class="tag">[opt-out compliance]</span>
+        <span class="tag">opt-out compliance</span>
         <h3>Gaps in website opt-out functionality under the microscope in privacy enforcement</h3>
-        <p class="meta">IAPP · Dec 2025</p>
-        <span class="read-more">read <span class="arrow" aria-hidden="true">→</span></span>
+        <p class="meta">IAPP · <time datetime="2025-12">Dec 2025</time></p>
+        <span class="read-more">read <span class="arrow" aria-hidden="true">→</span><span class="sr-only"> (opens in a new tab)</span></span>
       </a>
     </section>
 
     <!-- PROJECTS -->
-    <section id="projects" class="section">
-      <h2><span class="path">~/</span>projects</h2>
-      <a class="card"
-         href="https://medium.com/@vnhercules/extract-unsubscribe-links-from-emails-using-apps-script-and-python-800afb8e0ec6"
-         target="_blank" rel="noopener noreferrer">
-        <span class="tag">[automation]</span>
-        <h3>Extract Unsubscribe Links from Emails</h3>
-        <p>Using Google Apps Script and Python, this project gathers messages from Gmail and extracts unsubscribe links to Google Sheets.</p>
-        <span class="read-more">read <span class="arrow" aria-hidden="true">→</span></span>
-      </a>
+    <section id="projects" class="section projects">
+      <h2>projects</h2>
+      <div class="card placeholder">
+        <span class="sprout" aria-hidden="true">🌱</span>
+        <h3>something's brewing</h3>
+        <p>new projects coming soon.</p>
+      </div>
     </section>
 
     <!-- CONTACT -->
     <section id="contact" class="section contact">
-      <h2><span class="path">~/</span>contact</h2>
-      <p class="comment">// thanks for stopping by!</p>
+      <h2>contact</h2>
+      <p>thanks for stopping by!</p>
       <ul class="contact-links">
-        <li><a href="mailto:vnhercules@gmail.com">[email]</a></li>
-        <li><a href="https://github.com/vnhercules" target="_blank" rel="noopener noreferrer">[github]</a></li>
+        <li><a href="mailto:vnhercules@gmail.com">email</a></li>
+        <li><a href="https://github.com/vnhercules" target="_blank" rel="noopener noreferrer">github<span class="sr-only"> (opens in a new tab)</span></a></li>
       </ul>
     </section>
 
   </main>
 
   <footer class="site-footer container">
-    <p>© 2026 Vanesa Hercules · plain HTML &amp; CSS · hosted on GitHub Pages</p>
+    <p>© 2026 Vanesa Hercules · handmade with HTML &amp; CSS · no trackers, no cookies</p>
     <a href="#top" class="back-top">↑ back to top</a>
   </footer>
 
-  <script>
-    console.log("%c\n  hej! 👋  curious one, aren't you?\n  → github.com/vnhercules\n", "font-family:monospace;color:#4C6A7A");
-  </script>
 </body>
 </html>
