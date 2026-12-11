@@ -1,1 +1,16 @@
-Personal website
+# vnhercules.github.io
+
+My personal website, live at **https://vnhercules.github.io**.
+
+It's plain HTML and CSS with no build step, hosted on GitHub Pages from the `main` branch root.
+
+- `index.html`: the page
+- `style/style.css`: all styles (colors are CSS variables at the top; light mode only)
+- `404.html`: not-found page
+- `fonts/`: self-hosted Atkinson Hyperlegible (woff2, Latin subset) and its licence, `OFL.txt`
+- `og-image.png`: link-preview image for social sites
+
+**Self-contained by design:** the site makes no third-party requests. There are no trackers, analytics, cookies, scripts, external fonts or CDNs. A Content-Security-Policy in each page's `<head>` only allows same-origin styles and fonts and the inline favicon, so anything external that gets added by mistake is blocked by the browser.
+
+**To update:** edit, commit, and push to `main`. The site is live about a minute later.
+**To preview locally:** run `python -m http.server 8000`, then open http://localhost:8000.
