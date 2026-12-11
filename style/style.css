@@ -30,10 +30,11 @@
 
 /* ---- TOKENS ---- */
 :root {
-  --bg: #FFFFFF;
+  --bg: #FAF8F5;         /* warm paper */
+  --surface: #FFFFFF;    /* cards, lifted off the paper */
   --ink: #2B2A33;
   --muted: #5F5C6B;
-  --line: #ECEAF0;
+  --line: #E9E5DF;
   --accent: #5E54A8;     /* soft indigo */
   --wash: #F3F1F9;       /* faint lavender: tags, hovers */
   --tint: #E2DDF2;       /* selection, card hover border */
@@ -41,6 +42,33 @@
   --font: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 
   color-scheme: light;
+}
+
+/* Dark theme: soft charcoal, not black.
+   Follows the device setting unless the visitor picked light with the toggle. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1C1B22;
+    --surface: #24232B;
+    --ink: #E6E3EC;
+    --muted: #A9A5B5;
+    --line: #34323D;
+    --accent: #B3A9F0;
+    --wash: #2C2A38;
+    --tint: #3E3A57;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1C1B22;
+  --surface: #24232B;
+  --ink: #E6E3EC;
+  --muted: #A9A5B5;
+  --line: #34323D;
+  --accent: #B3A9F0;
+  --wash: #2C2A38;
+  --tint: #3E3A57;
+  color-scheme: dark;
 }
 
 /* ---- RESET ---- */
@@ -129,6 +157,33 @@ a { color: inherit; }
 }
 .site-header nav a:hover { background: var(--wash); color: var(--ink); }
 
+/* theme toggle: hidden until js/theme.js shows it */
+.header-end {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.1rem;
+  height: 2.1rem;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: none;
+  color: var(--muted);
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+.theme-toggle[hidden] { display: none; }
+.theme-toggle:hover { background: var(--wash); color: var(--ink); }
+.theme-toggle svg { width: 1.1rem; height: 1.1rem; }
+.theme-toggle .icon-sun { display: none; }
+.theme-toggle[aria-pressed="true"] .icon-sun { display: block; }
+.theme-toggle[aria-pressed="true"] .icon-moon { display: none; }
+
 /* ---- HERO ---- */
 .hero { padding: 4rem 0 3.5rem; }
 
@@ -180,7 +235,7 @@ p + p { margin-top: 0.9rem; }
   flex-direction: column;
   gap: 0.5rem;
   text-decoration: none;
-  background: var(--bg);
+  background: var(--surface);
   border-radius: 12px;
   padding: 1.5rem 1.5rem 1.25rem;
   border: 1px solid var(--line);
@@ -303,8 +358,10 @@ a.card:hover { border-color: var(--tint); }
 
 /* ---- PRINT ---- */
 @media print {
-  body { font-size: 11pt; color: #000; }
-  .skip-link, .site-header nav, .back-top, .read-more, .placeholder .sprout { display: none; }
+  body { font-size: 11pt; color: #000; background: #fff; }
+  h1, h2, h3, .logo { color: #000; }
+  .card { background: #fff; }
+  .skip-link, .site-header nav, .theme-toggle, .back-top, .read-more, .placeholder .sprout { display: none; }
   .hero { padding: 0 0 1rem; }
   .section { padding: 1rem 0; break-inside: avoid; }
   .about-text p, .dash-list, .card p, .contact p, .site-footer { color: #000; }
